@@ -1,0 +1,2 @@
+- Sensor de presencia con cámara para persona que pase mucho tiempo frente a la puerta
+- Desactivar todo el sistema en caso de intentos fallidos.
