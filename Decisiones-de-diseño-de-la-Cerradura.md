@@ -2,7 +2,7 @@
 
 ## Tipos de Mensajes
 
-####El mensaje que se va a enviar para una apertura no permitida: 
+#### El mensaje que se va a enviar para una apertura no permitida: 
 
 Teclado numérico:
 
@@ -14,7 +14,7 @@ Teclado numérico:
   elementoFisico: ""
 }
 ```
-####El mensaje que se envía cuando la puerta esta abierta mucho tiempo
+#### El mensaje que se envía cuando la puerta esta abierta mucho tiempo
 
 ```json
 {
@@ -24,7 +24,7 @@ Teclado numérico:
   elementoFisico: ""
 }
 ```
-####El mensaje que se envía cuando la puerta se intenta abrir a una hora no permitida
+#### El mensaje que se envía cuando la puerta se intenta abrir a una hora no permitida
 
 ```json
 {
@@ -33,5 +33,3 @@ Teclado numérico:
   elementoFisico: ""
 }
 ```
-
-# 
