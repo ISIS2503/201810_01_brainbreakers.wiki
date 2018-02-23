@@ -1,6 +1,9 @@
 # Mensaje que sale de la entidad física
 
-El mensaje que se va a enviar para una apertura no permitida: 
+## Tipos de Mensajes
+
+####El mensaje que se va a enviar para una apertura no permitida: 
+
 Teclado numérico:
 
 ```json
@@ -11,7 +14,7 @@ Teclado numérico:
   elementoFisico: ""
 }
 ```
-El mensaje que se envía cuando la puerta esta abierta mucho tiempo
+####El mensaje que se envía cuando la puerta esta abierta mucho tiempo
 
 ```json
 {
@@ -21,7 +24,7 @@ El mensaje que se envía cuando la puerta esta abierta mucho tiempo
   elementoFisico: ""
 }
 ```
-El mensaje que se envía cuando la puerta se intenta abrir a una hora no permitida
+####El mensaje que se envía cuando la puerta se intenta abrir a una hora no permitida
 
 ```json
 {
@@ -30,3 +33,5 @@ El mensaje que se envía cuando la puerta se intenta abrir a una hora no permiti
   elementoFisico: ""
 }
 ```
+
+# 
