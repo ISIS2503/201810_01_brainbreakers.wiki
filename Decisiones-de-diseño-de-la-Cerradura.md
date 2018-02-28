@@ -40,5 +40,9 @@ esta funciona con el reloj del hub
 
 ### Para el orden jerárquico de los componentes de MQTT va ser el siguiente:
 
+ #Criticidad/tipo/unidadResidencial/residencia/dispositivo
+
+**Criticidad:** Las notificaciones pueden tener 3 niveles de criticidad: *- Alta:* Cuando es una emergencia (Batería baja, puerta abierta X tiempo,X intentos de clave incorrecta y apertura de puerta en intervalo de tiempo no permitido). *-Media:* Cuando es un fallo(Red inalambrica interna caída, Internet del inmueble caído). *-Baja:* Cuando el dispositivo está en un estado normal(notificación de puerta abierta, notificación de puerta cerrada).
+Se decidió utilizar la criticidad como tópico de primer nivel para  minimizar el número de suscripciones que el cliente tiene que hacer y asignar una prioridad para optimizar el tiempo de respuesta de las mismas.
 
 
