@@ -40,7 +40,7 @@ esta funciona con el reloj del hub
 
 ### Para el orden jerárquico de los componentes de MQTT va ser el siguiente:
 
- __Criticidad/tipo/unidadResidencial/residencia/dispositivo__
+ _criticidad/tipo/unidadResidencial/residencia/dispositivo_
 
 **Criticidad:** Las notificaciones pueden tener 3 niveles de criticidad: 
 
