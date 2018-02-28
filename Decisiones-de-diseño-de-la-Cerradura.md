@@ -50,6 +50,6 @@ esta funciona con el reloj del hub
 
 **-Baja:** Cuando el dispositivo está en un estado normal(notificación de puerta abierta, notificación de puerta cerrada).
 
-Se decidió utilizar la criticidad como tópico de primer nivel para  minimizar el número de suscripciones que el cliente tiene que hacer y así lograr optimizar el tiempo de respuesta de las mismas.
+>Se decidió utilizar la criticidad como tópico de primer nivel para  minimizar el número de suscripciones que el cliente >tiene que hacer y así lograr optimizar el tiempo de respuesta de las mismas.
 
 
