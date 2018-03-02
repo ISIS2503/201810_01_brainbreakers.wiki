@@ -38,7 +38,7 @@ esta funciona con el reloj del hub
 
 # URLs de MQTT
 
-### Para el orden jerárquico de los componentes de MQTT va ser el siguiente:
+### El orden jerárquico de los componentes de MQTT va ser el siguiente:
 
  _criticidad/tipo/unidadResidencial/residencia/dispositivo_
 
