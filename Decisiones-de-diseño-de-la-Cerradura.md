@@ -2,9 +2,9 @@
 
 ## Tipos de Mensajes
 
-# Alerta1: *Apertura no permitida*, se detecta una presencia en horarios no permitidos
-# Alerta2: *Puerta abierta*, se ha abierto la puerta y lo ha estado por más del tiempo permitido
-# Alerta3: *Apertura sospechosa*, se han hecho 3 intentos de clave, todos incorrectos.
+Alerta1: *Apertura no permitida*, se detecta una presencia en horarios no permitidos
+Alerta2: *Puerta abierta*, se ha abierto la puerta y lo ha estado por más del tiempo permitido
+Alerta3: *Apertura sospechosa*, se han hecho 3 intentos de clave, todos incorrectos.
 
 
 #### El mensaje que se va a enviar para una apertura no permitida: 
