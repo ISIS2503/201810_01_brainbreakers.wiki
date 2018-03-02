@@ -52,4 +52,14 @@ esta funciona con el reloj del hub
 
 >Se decidió utilizar la criticidad como tópico de primer nivel para  minimizar el número de suscripciones que el cliente >tiene que hacer y así lograr optimizar el tiempo de respuesta de las mismas.
 
+**Tipo**: Cata criticidad tiene tipos, por ejemplo, como se explicó anteriormente, la criticidad alta corresponde a emergencias, luego en tipo tenemos: aperturaNoPermitida, puertaAbierta, claveIncorrecta.
+
+Así mismo, para fallos: redCaida, sinInternetInmueble. Para estado normal: open, close.
+
+En cuanto a los _topics_:  *_unidadResidencial,residencia,dispositivo_*, corresponden a la unidad residencial o conjunto, la casa o apartamento y la puerta, respectivamente. Estos nos permiten tener en detalle la residencia sobre la cual se está notificando.
+
+
+
+
+
 
