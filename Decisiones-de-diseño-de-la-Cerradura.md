@@ -3,43 +3,33 @@
 ## Tipos de Mensajes
 
 ### Alerta1: *Apertura no permitida*, se detecta una presencia en horarios no permitidos
+
+```json
+{
+  alerta: "",
+  place: "",
+  hora:""
+}
+```
 ### Alerta2: *Puerta abierta*, se ha abierto la puerta y lo ha estado por más del tiempo permitido
+```json
+{
+  alerta: "",
+  place: "",
+  hora:""
+}
+```
 ### Alerta3: *Apertura sospechosa*, se han hecho 3 intentos de clave, todos incorrectos.
-
-
-#### El mensaje que se va a enviar para una apertura no permitida: 
-
-Teclado numérico:
-
 ```json
 {
-  numeroCasa: "",
-  horaEnvio: "",
-  claveIngresada: "",
-  elementoFisico: ""
+  alerta: "",
+  place: "",
+  hora:""
 }
 ```
-#### El mensaje que se envía cuando la puerta esta abierta mucho tiempo
 
-Sensor de abierto:
 
-```json
-{
-  numeroCasa: "",
-  horaEnvio: "",
-  estado: "",
-  elementoFisico: ""
-}
-```
-#### El mensaje que se envía cuando la puerta se intenta abrir a una hora no permitida
 
-esta funciona con el reloj del hub
-```json
-{
-  numeroCasa: "",
-  horaEnvio: ""
-}
-```
 
 # URLs de MQTT
 
